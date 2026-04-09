@@ -1,0 +1,17 @@
+name = "microsoft-account-manager"
+main = "worker/index.ts"
+compatibility_date = "2026-04-06"
+workers_dev = true
+
+assets = { directory = "./dist", binding = "ASSETS" }
+
+[vars]
+ADMIN_USERNAME = "admin"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "account_manager_db"
+database_id = "2a3d9f9f-1119-448b-93db-853a10546ba9"
+
+[observability]
+enabled = true
